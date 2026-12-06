@@ -1,39 +1,32 @@
 {
   "schema": "solana-ecosystem-pulse/v1",
-  "generatedAt": "2026-12-05T20:33:57.136444+00:00",
+  "generatedAt": "2026-12-06T07:40:16.660823+00:00",
   "readOnly": true,
   "metrics": {
     "rpcUrl": "https://api.mainnet-beta.solana.com",
     "rpcHealth": "ok",
-    "slot": 477913283,
-    "blockTime": 1796502829,
+    "slot": 478100740,
+    "blockTime": 1796542809,
     "epoch": 1106,
-    "epochSlotIndex": 121283,
+    "epochSlotIndex": 308740,
     "slotsInEpoch": 432000,
-    "epochProgressPct": 28.07,
+    "epochProgressPct": 71.47,
     "samplePeriodSecs": 60,
-    "transactionsInSample": 111339,
+    "transactionsInSample": 81257,
     "slotsInSample": 280,
-    "tps": 1855.65,
+    "tps": 1354.28,
     "slotTimeMs": 214.29,
     "activeValidators": 638,
     "delinquentValidators": 36,
     "top10StakePct": 24.77,
     "currentStakeSol": 415871088.31,
-    "totalSupplySol": 638771066.73,
-    "circulatingSupplySol": 593057146.49,
-    "nonCirculatingSupplySol": 45713920.24,
-    "solPriceUsd": 56.52,
-    "solanaTvlUsd": 3911178458
+    "totalSupplySol": 638770889.74,
+    "circulatingSupplySol": 593056969.04,
+    "nonCirculatingSupplySol": 45713920.7,
+    "solPriceUsd": 58.89,
+    "solanaTvlUsd": 4025681437
   },
-  "anomalies": [
-    {
-      "metric": "tps",
-      "label": "Recent TPS changed materially",
-      "changePct": 36.43,
-      "severity": "medium"
-    }
-  ],
+  "anomalies": [],
   "sources": {
     "solanaRpc": "https://api.mainnet-beta.solana.com",
     "coinGecko": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd",
