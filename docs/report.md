@@ -1,24 +1,24 @@
 # Solana Ecosystem Pulse
 
-Generated: `2026-12-15T13:59:28.161896+00:00`
+Generated: `2026-12-16T08:37:42.885587+00:00`
 
 This report uses read-only public endpoints. It does not sign, submit, or simulate transactions.
 
 ## Network
 
 - RPC health: **ok**
-- Slot: **481,832,429**
-- Epoch: **1,115**, 35.28% complete
-- Recent TPS: **1,329.10**; slot time: **215.83 ms**
-- Active validators: **636**; delinquent: **46**
-- Top-10 active stake: **25.08%**
+- Slot: **482,141,349**
+- Epoch: **1,116**, 6.79% complete
+- Recent TPS: **1,549.88**; slot time: **218.98 ms**
+- Active validators: **635**; delinquent: **47**
+- Top-10 active stake: **24.97%**
 
 ## Market and supply
 
-- SOL price: **$56.30**
-- Solana TVL: **$3,905,112,653**
-- Total supply: **639,314,815.60 SOL**
-- Circulating supply: **595,541,522.38 SOL**
+- SOL price: **$55.73**
+- Solana TVL: **$3,883,014,579**
+- Total supply: **639,375,256.06 SOL**
+- Circulating supply: **595,596,481.67 SOL**
 
 ## Anomalies
 
